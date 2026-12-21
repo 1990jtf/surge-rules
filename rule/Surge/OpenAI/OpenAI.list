@@ -1,9 +1,9 @@
 # NAME: OpenAI
 # REPO: https://github.com/1990jtf/surge-rules
-# UPDATED: 2026-11-16
-# DOMAIN: 14
+# UPDATED: 2026-12-21
+# DOMAIN: 15
 # DOMAIN-SUFFIX: 6
-# TOTAL: 20
+# TOTAL: 21
 
 # ChatGPT, Codex, authentication and OpenAI API
 # chatgpt.com also covers Codex streaming and ws.chatgpt.com.
@@ -31,3 +31,6 @@ DOMAIN,openai-api.arkoselabs.com
 DOMAIN,chatgpt.livekit.cloud
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o33249.ingest.sentry.io
+
+# Officially documented endpoints from the weekly audit
+DOMAIN,openaifoundation.org
